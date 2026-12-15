@@ -1,6 +1,6 @@
 # Sorteador Jogada Final
 
-Sorteador para a campanha de iPhones da Sem Parar Empresas. Lê a planilha da campanha, separa os participantes por diretoria e sorteia um ou mais ganhadores, com peso proporcional à quantidade de cupons.
+Sorteador para a campanha da Sem Parar Empresas. Lê a planilha da campanha, separa os participantes por diretoria e sorteia um ou mais ganhadores, com peso proporcional à quantidade de cupons.
 
 Roda direto no navegador. Não tem servidor nem build: os dados da planilha ficam só na máquina de quem abre a página.
 
